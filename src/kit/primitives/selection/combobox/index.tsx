@@ -46,12 +46,7 @@ export function Combobox(props: ComboboxProps) {
   const shown = useMemo(() => (needle === "" ? options : options.filter((option) => option.label.toLowerCase().includes(needle))), [options, needle]);
   const collection = useMemo(
     () =>
-      zag.collection({
-        items: shown,
-        itemToValue: (item) => item.value,
-        itemToString: (item) => item.label,
-        isItemDisabled: (item) => item.disabled === true,
-      }),
+      zag.collection({ items: shown, itemToValue: (item) => item.value, itemToString: (item) => item.label, isItemDisabled: (item) => item.disabled === true }),
     [shown],
   );
   const service = useMachine(zag.machine, {

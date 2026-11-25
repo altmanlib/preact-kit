@@ -21,11 +21,5 @@ export default defineDemo({
   name: "SearchInput",
   kind: "primitive",
   summary: "A compact text filter for a toolbar; Esc clears it.",
-  examples: [
-    {
-      title: "Filtering a list",
-      note: "Use TextField when the input needs a visible label and hint.",
-      render: () => <SearchDemo />,
-    },
-  ],
+  examples: [{ title: "Filtering a list", note: "Use TextField when the input needs a visible label and hint.", render: () => <SearchDemo /> }],
 });

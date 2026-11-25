@@ -58,8 +58,7 @@ export function Drawer({
         onSubmit={(event) => {
           event.preventDefault();
           if (!submitDisabled) onSubmit();
-        }}
-      >
+        }}>
         <DialogHead api={api} title={title} onClose={leave} />
         <div class="dialog-body drawer-body">
           {children}

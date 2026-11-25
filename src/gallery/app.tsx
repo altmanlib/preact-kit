@@ -39,8 +39,7 @@ function Sidebar({ onNavigate }: { onNavigate: () => void }) {
                       href={demoPath(demo.name)}
                       class={active ? "g-link g-link-on" : "g-link"}
                       aria-current={active ? "page" : undefined}
-                      onClick={onNavigate}
-                    >
+                      onClick={onNavigate}>
                       {demo.name}
                     </a>
                   </li>
@@ -108,8 +107,7 @@ export function App() {
             aria-controls="gallery-nav"
             onClick={() => {
               navOpen.value = !navOpen.value;
-            }}
-          >
+            }}>
             <MenuGlyph open={navOpen.value} />
           </IconButton>
           <a class="g-brand" href="#/" onClick={closeNav}>

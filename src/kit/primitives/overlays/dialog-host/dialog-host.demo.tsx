@@ -23,8 +23,7 @@ function Buttons() {
               <p>Rendered by a function that receives `close`.</p>
             </Modal>
           ))
-        }
-      >
+        }>
         Open inline
       </Button>
     </>

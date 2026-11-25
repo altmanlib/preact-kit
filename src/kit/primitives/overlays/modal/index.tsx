@@ -56,8 +56,7 @@ export function Modal({
               .catch(() => {
                 /* The caller keeps the dialog open and surfaces the failure through `error`. */
               });
-          }}
-        >
+          }}>
           {head}
           <div class="dialog-body">
             {children}

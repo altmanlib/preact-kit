@@ -20,8 +20,7 @@ function Bar() {
           if (!link) return;
           event.preventDefault();
           path.value = link.getAttribute("href") ?? path.value;
-        }}
-      >
+        }}>
         <TopNav items={ITEMS} path={path.value} />
       </div>
     </div>

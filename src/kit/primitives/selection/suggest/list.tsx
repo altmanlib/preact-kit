@@ -59,8 +59,7 @@ export function SuggestList({
       class="pop suggest-list"
       style={`position-anchor: ${anchor}`}
       // A press on the list must not take focus from the input, or the blur would close the list before the click lands.
-      onPointerDown={(event) => event.preventDefault()}
-    >
+      onPointerDown={(event) => event.preventDefault()}>
       {rows.map((row, index) => (
         <div
           key={row.key}
@@ -69,8 +68,7 @@ export function SuggestList({
           class="pop-item suggest-item"
           aria-selected={index === active}
           onPointerMove={() => onHover(index)}
-          onClick={() => onPick(index)}
-        >
+          onClick={() => onPick(index)}>
           {row.leading}
           <span class="suggest-label">{row.label}</span>
           {row.hint ? <span class="suggest-hint">{row.hint}</span> : null}

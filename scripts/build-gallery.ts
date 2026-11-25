@@ -13,9 +13,7 @@ const result = await Bun.build({
   outdir,
   minify: true,
   publicPath,
-  define: {
-    "process.env.NODE_ENV": JSON.stringify("production"),
-  },
+  define: { "process.env.NODE_ENV": JSON.stringify("production") },
 });
 
 if (!result.success) {

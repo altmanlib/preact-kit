@@ -38,10 +38,6 @@ export default defineDemo({
   kind: "primitive",
   summary: "Choose one value from a short list.",
   examples: [
-    {
-      title: "States",
-      note: "Placeholder, preselected, disabled option, disabled, error. ArrowDown on the button opens it.",
-      render: () => <SelectDemo />,
-    },
+    { title: "States", note: "Placeholder, preselected, disabled option, disabled, error. ArrowDown on the button opens it.", render: () => <SelectDemo /> },
   ],
 });

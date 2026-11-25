@@ -42,8 +42,7 @@ export default defineDemo({
               <Button variant="text" size="sm">
                 Retry
               </Button>
-            }
-          >
+            }>
             The export failed.
           </Note>
           <Note
@@ -52,8 +51,7 @@ export default defineDemo({
               <Button variant="text" size="sm">
                 Undo
               </Button>
-            }
-          >
+            }>
             Three items were removed from the list.
           </Note>
         </div>
@@ -70,8 +68,7 @@ export default defineDemo({
               <Button variant="text" size="sm">
                 View
               </Button>
-            }
-          >
+            }>
             The import finished and every row in the file was added to the list without any problem at all.
           </Note>
         </div>

@@ -20,11 +20,5 @@ export default defineDemo({
   name: "Slider",
   kind: "primitive",
   summary: "Choose a number, or a span between two, by dragging.",
-  examples: [
-    {
-      title: "Single and range",
-      note: "Use NumberField when the value must be typed exactly.",
-      render: () => <SliderDemo />,
-    },
-  ],
+  examples: [{ title: "Single and range", note: "Use NumberField when the value must be typed exactly.", render: () => <SliderDemo /> }],
 });

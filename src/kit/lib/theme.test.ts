@@ -13,11 +13,7 @@ const memoryStorage = (initial: Record<string, string> = {}): ThemeStorage & { d
 
 const fakeRoot = (): ThemeRoot & { attributes: Record<string, string> } => {
   const attributes: Record<string, string> = {};
-  return {
-    attributes,
-    setAttribute: (name, value) => void (attributes[name] = value),
-    removeAttribute: (name) => void delete attributes[name],
-  };
+  return { attributes, setAttribute: (name, value) => void (attributes[name] = value), removeAttribute: (name) => void delete attributes[name] };
 };
 
 const brokenStorage: ThemeStorage = {

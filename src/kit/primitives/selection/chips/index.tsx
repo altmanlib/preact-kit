@@ -19,8 +19,7 @@ export function Chips<T extends string>(props: ChipsProps<T>) {
           type="button"
           class={`chip${option.value === value ? " chip-on" : ""}`}
           aria-pressed={option.value === value}
-          onClick={() => onChange(option.value)}
-        >
+          onClick={() => onChange(option.value)}>
           {option.label}
         </button>
       ))}

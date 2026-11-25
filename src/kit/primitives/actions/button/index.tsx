@@ -42,8 +42,7 @@ export function Button({ variant, size, type = "button", class: className, child
       type={type}
       class={buttonClass({ variant, size, busy: isBusy }, className as string | undefined)}
       disabled={disabled || isBusy}
-      aria-busy={isBusy || undefined}
-    >
+      aria-busy={isBusy || undefined}>
       {isBusy ? <BusyContents>{children}</BusyContents> : children}
     </button>
   );
@@ -65,8 +64,7 @@ export function LinkButton({ variant, size, class: className, children, busy, on
           return;
         }
         onClick?.(event);
-      }}
-    >
+      }}>
       {isBusy ? <BusyContents>{children}</BusyContents> : children}
     </a>
   );

@@ -26,11 +26,5 @@ export default defineDemo({
   name: "TagsInput",
   kind: "primitive",
   summary: "Type to build a list of removable tags.",
-  examples: [
-    {
-      title: "States",
-      note: "Duplicates are ignored regardless of case. Use Chips to filter by a fixed set instead.",
-      render: () => <TagsDemo />,
-    },
-  ],
+  examples: [{ title: "States", note: "Duplicates are ignored regardless of case. Use Chips to filter by a fixed set instead.", render: () => <TagsDemo /> }],
 });

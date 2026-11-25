@@ -67,8 +67,7 @@ export function FileUpload(props: FileUploadProps) {
         class={invalid ? "dropzone dropzone-bad" : "dropzone"}
         {...api.getDropzoneProps()}
         aria-describedby={describedBy}
-        aria-invalid={invalid || undefined}
-      >
+        aria-invalid={invalid || undefined}>
         {/* Zag types the hidden input role more loosely than Preact accepts */}
         <input {...inputProps(api.getHiddenInputProps())} />
         <UploadCloud size={20} aria-hidden="true" />

@@ -14,12 +14,7 @@ export function isInvalid(error: string | undefined): boolean {
 export function useFieldNotes(
   hint?: string,
   error?: string,
-): {
-  hintId: string | undefined;
-  errorId: string | undefined;
-  describedBy: string | undefined;
-  invalid: boolean;
-} {
+): { hintId: string | undefined; errorId: string | undefined; describedBy: string | undefined; invalid: boolean } {
   const hintId = useId();
   const errorId = useId();
   const invalid = isInvalid(error);

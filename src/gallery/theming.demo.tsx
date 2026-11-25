@@ -15,8 +15,7 @@ function BrandSwitcher() {
             variant={current === preset.ink ? "primary" : "default"}
             onClick={() => {
               brandInk.value = preset.ink;
-            }}
-          >
+            }}>
             {preset.label}
           </Button>
         ))}

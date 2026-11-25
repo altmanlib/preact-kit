@@ -63,8 +63,7 @@ function FooterStartDemo() {
             <Button variant="quiet" size="sm" onClick={() => (seed.value += 1)}>
               Shuffle
             </Button>
-          }
-        >
+          }>
           <p>Current seed: {seed.value}. `footerStart` sits opposite cancel/confirm.</p>
         </Modal>
       ) : null}

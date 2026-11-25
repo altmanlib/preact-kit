@@ -36,8 +36,7 @@ export function ConfirmButton({
           onSubmit={onConfirm}
           submitLabel={confirmLabel}
           submitVariant={button.variant === "danger" ? "danger" : "primary"}
-          error={error}
-        >
+          error={error}>
           <p>{question}</p>
         </Modal>
       ) : null}

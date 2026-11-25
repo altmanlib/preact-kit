@@ -117,8 +117,7 @@ export function CommandPalette({
                 aria-selected={index === current}
                 data-highlighted={index === current ? "" : undefined}
                 onPointerMove={() => setActive(index)}
-                onClick={() => run(item)}
-              >
+                onClick={() => run(item)}>
                 {item.icon}
                 <span class="palette-label">{item.label}</span>
                 {item.hint !== undefined ? <span class="palette-hint">{item.hint}</span> : null}

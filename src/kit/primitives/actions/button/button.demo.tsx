@@ -17,8 +17,7 @@ function BusyToggle() {
           setTimeout(() => {
             busy.value = false;
           }, 2000);
-        }}
-      >
+        }}>
         Save changes
       </Button>
       <span class="muted">Clicks: {clicks.value}</span>
@@ -125,10 +124,6 @@ export default defineDemo({
         </>
       ),
     },
-    {
-      title: "Busy on click",
-      note: "The width stays the same while the action runs; further clicks do not count.",
-      render: () => <BusyToggle />,
-    },
+    { title: "Busy on click", note: "The width stays the same while the action runs; further clicks do not count.", render: () => <BusyToggle /> },
   ],
 });

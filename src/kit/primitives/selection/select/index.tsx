@@ -14,15 +14,7 @@ import { OptionList, type SelectOption } from "./option-list.tsx";
 
 export type { SelectOption };
 
-type SelectOwn = {
-  label: string;
-  hint?: string;
-  error?: string;
-  options: SelectOption[];
-  placeholder?: string;
-  name?: string;
-  disabled?: boolean;
-};
+type SelectOwn = { label: string; hint?: string; error?: string; options: SelectOption[]; placeholder?: string; name?: string; disabled?: boolean };
 
 /** The props of `Select`: the own props, then either a `field` signal or `value` with `onChange` (never both). */
 export type SelectProps = SelectOwn & Bound<string | undefined>;

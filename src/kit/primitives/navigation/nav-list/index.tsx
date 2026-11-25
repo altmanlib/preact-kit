@@ -45,8 +45,7 @@ export function NavList({ label, items, current, onSelect }: { label: string; it
           if (next === undefined) return;
           event.preventDefault();
           rows[next]?.focus();
-        }}
-      >
+        }}>
         {items.map((item) => {
           const marked = item.key === current;
           const body = (
@@ -67,8 +66,7 @@ export function NavList({ label, items, current, onSelect }: { label: string; it
                   // A disabled link has no address, so it is neither focusable nor followed.
                   href={item.disabled ? undefined : item.href}
                   aria-current={marked ? "page" : undefined}
-                  aria-disabled={item.disabled ? true : undefined}
-                >
+                  aria-disabled={item.disabled ? true : undefined}>
                   {body}
                 </a>
               ) : (

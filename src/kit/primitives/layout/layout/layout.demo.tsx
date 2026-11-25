@@ -89,8 +89,7 @@ export default defineDemo({
               <Button variant="primary" size="sm">
                 Save
               </Button>
-            }
-          >
+            }>
             <Card title="Profile">Name and avatar.</Card>
             <Card title="Billing">Plan and invoices.</Card>
           </Page>

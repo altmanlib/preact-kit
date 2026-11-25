@@ -12,14 +12,7 @@ const EXIT_MS = 320;
 const TYPES: Record<ToastTone, zag.Type> = { info: "info", ok: "success", warn: "warning", bad: "error" };
 
 /** The Zag toast store behind `showToast`; the `Toaster` component draws it. */
-export const toaster = zag.createStore({
-  placement: "bottom",
-  overlap: false,
-  gap: 8,
-  max: MAX_TOASTS,
-  removeDelay: EXIT_MS,
-  offsets: "1rem",
-});
+export const toaster = zag.createStore({ placement: "bottom", overlap: false, gap: 8, max: MAX_TOASTS, removeDelay: EXIT_MS, offsets: "1rem" });
 
 /** The tone a toast was raised with (its Zag `type` mapped back). */
 export function toneOf(type: zag.Type | undefined): ToastTone {

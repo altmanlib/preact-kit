@@ -14,14 +14,10 @@ import { FieldNotes, isInvalid, useFieldNotes } from "../field/index.tsx";
 /** The props of `NumberField`: either a `field` signal or `value` with `onChange` (never both); both carry the text, not the number. */
 export type NumberFieldProps = NumberFieldOwn & Bound<string>;
 
-type NumberFieldOwn = {
-  label: string;
-  hint?: string;
-  error?: string;
-  min?: number;
-  max?: number;
-  step?: number;
-} & Omit<ComponentProps<"input">, "value" | "onChange" | "onInput" | "type" | "min" | "max" | "step" | "label">;
+type NumberFieldOwn = { label: string; hint?: string; error?: string; min?: number; max?: number; step?: number } & Omit<
+  ComponentProps<"input">,
+  "value" | "onChange" | "onInput" | "type" | "min" | "max" | "step" | "label"
+>;
 
 /**
  * A labelled number input that follows `field` (the text, so an empty or half-typed value can be held), or is plain

@@ -54,10 +54,6 @@ export default defineDemo({
   kind: "primitive",
   summary: "Choose one value from a long list by typing to narrow it.",
   examples: [
-    {
-      title: "States",
-      note: "Typing filters; arrows, Enter and Esc work as in Select. Use Select for a short list.",
-      render: () => <ComboboxDemo />,
-    },
+    { title: "States", note: "Typing filters; arrows, Enter and Esc work as in Select. Use Select for a short list.", render: () => <ComboboxDemo /> },
   ],
 });

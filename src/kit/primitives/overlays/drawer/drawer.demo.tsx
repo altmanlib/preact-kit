@@ -19,8 +19,7 @@ function DrawerDemo({ stickyFooter }: { stickyFooter: boolean }) {
           stickyFooter={stickyFooter}
           onClose={() => (open.value = false)}
           onSubmit={() => (open.value = false)}
-          submitLabel="Create"
-        >
+          submitLabel="Create">
           <TextField label="Name" field={fields.name} />
           <TextAreaField label="Note" field={fields.note} />
         </Drawer>
@@ -43,8 +42,7 @@ function ViewDrawerDemo() {
             items={[
               { key: "a", label: "Overview" },
               { key: "b", label: "Settings" },
-            ]}
-          >
+            ]}>
             {tab.value === "a" ? <p>Overview content.</p> : <p>Settings content.</p>}
           </Tabs>
         </Drawer>

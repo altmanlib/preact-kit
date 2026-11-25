@@ -6,13 +6,19 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["src/**/*.ts", "src/**/*.tsx", "scripts/**/*.ts", "biome.json"]
+    "includes": [
+      "src/**/*.ts",
+      "src/**/*.tsx",
+      "scripts/**/*.ts",
+      "biome.json"
+    ]
   },
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
     "indentWidth": 2,
-    "lineWidth": 160
+    "lineWidth": 160,
+    "bracketSameLine": true
   },
   "assist": {
     "enabled": true,
@@ -24,7 +30,8 @@
   },
   "javascript": {
     "formatter": {
-      "semicolons": "always"
+      "semicolons": "always",
+      "expand": "never"
     }
   }
 }

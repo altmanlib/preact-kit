@@ -22,12 +22,7 @@ export type TabsProps = TabsOwn & Bound<string>;
 export function Tabs(props: TabsProps) {
   const { value, set, rest } = bound<string, TabsOwn>(props);
   const { label, items, children } = rest;
-  const service = useMachine(zag.machine, {
-    id: useId(),
-    value,
-    activationMode: "automatic",
-    onValueChange: (details) => set(details.value),
-  });
+  const service = useMachine(zag.machine, { id: useId(), value, activationMode: "automatic", onValueChange: (details) => set(details.value) });
   const api = zag.connect(service, normalizeProps);
 
   return (

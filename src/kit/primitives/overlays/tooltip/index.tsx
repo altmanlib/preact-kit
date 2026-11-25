@@ -14,12 +14,7 @@ import { popupPositioning } from "../../../lib/zag.ts";
  * describes. Keep `text` to a few words: anything the user needs in order to act belongs in the page, not in a tooltip.
  */
 export function Tooltip({ text, children }: { text: string; children: ComponentChildren }) {
-  const service = useMachine(zag.machine, {
-    id: useId(),
-    openDelay: 300,
-    closeDelay: 100,
-    positioning: popupPositioning("top", { gutter: 6 }),
-  });
+  const service = useMachine(zag.machine, { id: useId(), openDelay: 300, closeDelay: 100, positioning: popupPositioning("top", { gutter: 6 }) });
   const api = zag.connect(service, normalizeProps);
 
   return (

@@ -62,8 +62,7 @@ export function Dropdown({
             <div
               key={item.key}
               class={item.tone === "danger" ? "pop-item pop-item-danger" : "pop-item"}
-              {...api.getItemProps({ value: item.key, disabled: item.disabled })}
-            >
+              {...api.getItemProps({ value: item.key, disabled: item.disabled })}>
               {item.label}
             </div>
           ))}

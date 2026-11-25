@@ -7,14 +7,7 @@ import { useFieldNotes } from "../field/index.tsx";
 
 export type RadioOption = { value: string; label: string; hint?: string; disabled?: boolean };
 
-type RadioGroupOwn = {
-  label: string;
-  hint?: string;
-  error?: string;
-  options: RadioOption[];
-  name?: string;
-  disabled?: boolean;
-};
+type RadioGroupOwn = { label: string; hint?: string; error?: string; options: RadioOption[]; name?: string; disabled?: boolean };
 
 /** The props of `RadioGroup`: the own props, then either a `field` signal or `value` with `onChange` (never both). */
 export type RadioGroupProps = RadioGroupOwn & Bound<string | undefined>;

@@ -184,8 +184,7 @@ export function MentionInput(props: MentionInputProps) {
       data-empty={empty.value}
       style={`anchor-name: ${anchor}`}
       onFocusIn={() => view.current && refresh(view.current)}
-      onFocusOut={() => (match.value = undefined)}
-    >
+      onFocusOut={() => (match.value = undefined)}>
       <div ref={mount} />
       <SuggestList
         id={id}

@@ -27,8 +27,7 @@ function MentionDemo() {
             leading: <Avatar name={person.name} size="sm" />,
           }))
         }
-        onPick={(pick) => (text.value = pick.text)}
-      >
+        onPick={(pick) => (text.value = pick.text)}>
         <textarea
           class="input"
           rows={3}
@@ -68,8 +67,7 @@ function TwoTriggersDemo() {
       label="Mentions and tags"
       triggers={["@", "#"]}
       items={(match) => (sources[match.trigger] ?? []).filter((row) => row.label.toLowerCase().startsWith(match.query.toLowerCase()))}
-      onPick={(pick) => (text.value = pick.text)}
-    >
+      onPick={(pick) => (text.value = pick.text)}>
       <input class="input" placeholder="@ for people, # for tags…" value={text.value} onInput={(event) => (text.value = event.currentTarget.value)} />
     </Suggest>
   );

@@ -53,8 +53,7 @@ export function ErrorNote({ error, onRetry }: { error: unknown; onRetry?: () => 
             {kitText.retry}
           </Button>
         ) : undefined
-      }
-    >
+      }>
       {errorMessage(error)}
     </Note>
   );

@@ -9,10 +9,7 @@ type DialogApi = {
    * Open a dialog. Pass a component and its props (`onClose` is supplied by the host), or a render function that
    * receives `close`.
    */
-  open: {
-    <P extends { onClose: Close }>(Component: ComponentType<P>, props: Omit<P, "onClose">): void;
-    (render: (close: Close) => ComponentChildren): void;
-  };
+  open: { <P extends { onClose: Close }>(Component: ComponentType<P>, props: Omit<P, "onClose">): void; (render: (close: Close) => ComponentChildren): void };
   close: Close;
 };
 

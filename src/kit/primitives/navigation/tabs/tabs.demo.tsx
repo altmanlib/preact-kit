@@ -15,8 +15,7 @@ function TabsDemo() {
           { key: "history", label: "History" },
           { key: "refunds", label: "Refunds", disabled: true },
           { key: "raw", label: "Raw" },
-        ]}
-      >
+        ]}>
         <p class="muted">Panel for “{tab.value}”.</p>
       </Tabs>
     </div>

@@ -35,10 +35,7 @@ export function Popover({
   size?: ButtonProps["size"];
   children: ComponentChildren;
 }) {
-  const service = useMachine(zag.machine, {
-    id: useId(),
-    positioning: popupPositioning(align === "end" ? "bottom-end" : "bottom-start"),
-  });
+  const service = useMachine(zag.machine, { id: useId(), positioning: popupPositioning(align === "end" ? "bottom-end" : "bottom-start") });
   const api = zag.connect(service, normalizeProps);
 
   return (

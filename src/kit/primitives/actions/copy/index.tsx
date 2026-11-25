@@ -25,8 +25,7 @@ export function CopyButton({ value, title = kitText.copy }: { value: string | ((
         setTimeout(() => {
           copied.value = "idle";
         }, 1500);
-      }}
-    >
+      }}>
       {state === "done" ? <Check aria-hidden="true" /> : state === "failed" ? <TriangleAlert aria-hidden="true" /> : <Copy aria-hidden="true" />}
     </IconButton>
   );

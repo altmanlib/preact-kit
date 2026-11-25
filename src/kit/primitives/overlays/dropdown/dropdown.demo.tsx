@@ -17,8 +17,7 @@ function DropdownDemo({ align }: { align: "start" | "end" }) {
             { key: "copy", label: "Copy id", onSelect: pick("copy") },
             { key: "refund", label: "Refund", onSelect: pick("refund"), disabled: true },
             { key: "delete", label: "Delete", tone: "danger", onSelect: pick("delete") },
-          ]}
-        >
+          ]}>
           Actions
         </Dropdown>
       </div>

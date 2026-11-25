@@ -49,25 +49,9 @@ export const ZONES: Zone[] = [
     uses: ["kit/demo.ts", "kit/texts.ts", "kit/lib", "kit/primitives"],
     browser: true,
   },
-  {
-    name: "gallery",
-    paths: ["gallery"],
-    why: "the showcase app; it reads the kit, and the kit never reads it",
-    uses: ["kit"],
-    browser: true,
-  },
-  {
-    name: "architecture",
-    paths: ["architecture.ts", "architecture.test.ts"],
-    why: "the rule table and its check are tooling",
-    uses: [],
-  },
-  {
-    name: "server.ts",
-    paths: ["server.ts"],
-    why: "the dev server only serves the gallery entry",
-    uses: ["gallery/index.html"],
-  },
+  { name: "gallery", paths: ["gallery"], why: "the showcase app; it reads the kit, and the kit never reads it", uses: ["kit"], browser: true },
+  { name: "architecture", paths: ["architecture.ts", "architecture.test.ts"], why: "the rule table and its check are tooling", uses: [] },
+  { name: "server.ts", paths: ["server.ts"], why: "the dev server only serves the gallery entry", uses: ["gallery/index.html"] },
 ];
 
 const covers = (path: string, file: string): boolean => file === path || file.startsWith(`${path}/`);

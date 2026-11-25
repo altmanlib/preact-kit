@@ -120,8 +120,7 @@ export function Suggest({
         if (action.type === "move") active.value = action.index;
         else if (action.type === "pick") pick(activeIndex);
         else dismissed.value = match.value?.start;
-      }}
-    >
+      }}>
       {children}
       <SuggestList
         id={id}
