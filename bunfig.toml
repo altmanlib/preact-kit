@@ -1,4 +1,4 @@
-# TypeScript formatting authority is bun fmt; editor must not format TS via Biome (.vscode/settings.json).
+# Formatting authority: `bun run format` / `bun run format:check`.
 [fmt]
 printWidth = 160
 tabWidth = 2
@@ -7,4 +7,3 @@ semi = true
 sortImports = true
 bracketSameLine = true
 objectWrap = "collapse"
-

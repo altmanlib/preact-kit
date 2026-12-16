@@ -28,7 +28,6 @@ export function set<T>(field: Signal<T>, value: T) {
 /** One signal per key, created once; the keys are the field names and the initial values are the strings they start with. */
 export function useFields<K extends string>(initial: Record<K, string>): Record<K, Signal<string>> {
   // The initial values are read once on purpose: later renders keep what the user has typed.
-  // biome-ignore lint/correctness/useExhaustiveDependencies: see above
   return useMemo(() => Object.fromEntries(Object.entries<string>(initial).map(([key, value]) => [key, signal(value)])) as Record<K, Signal<string>>, []);
 }
 
