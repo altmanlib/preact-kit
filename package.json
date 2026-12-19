@@ -27,9 +27,9 @@
     "./package.json": "./package.json"
   },
   "engines": {
-    "bun": ">=1.4.4"
+    "bun": ">=1.5.0"
   },
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "gen": "bun scripts/gen-demos.ts",
     "dev": "bun run gen && bun src/server.ts",
@@ -68,7 +68,7 @@
   "devDependencies": {
     "@preact/signals": "^2.11.4",
     "@tanstack/preact-query": "^5.105.0",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.5.0",
     "preact": "^11.1.0",
     "prosemirror-commands": "^1.7.2",
     "prosemirror-history": "^1.5.1",
